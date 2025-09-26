@@ -7,7 +7,7 @@ O diagrama foi desenvolvido no **draw.io** e representa a arquitetura estudada d
 ---
 
 ## 🖼️ Diagrama
-![Diagrama EC2](./diagrama-ec2.png)
+![Diagrama EC2](./diagrama-ec2.drawio.png)
 
 ---
 
